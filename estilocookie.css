@@ -1,38 +1,102 @@
-body
-{color: black;
-font-family: verdana, tharoma, times;
-font-size:15px;
-background-color: #92a2a7ee;}
-
-
-p{
-	font-family: sans-serif;
-	font-size: 20pt;
-	text-align: center;
-	background-color: aliceblue;
-
+/*mais bonito e menos caotico*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
- h1
- {
-	text-align: center;
-	font-family: sans-serif;
-	font-size: 40pt;
-	font-weight: bold;
-	background-color: #457392;
-	color: rgb(255, 255, 255);
- }
 
- ul
- {
-	font-family: sans-serif;
-	font-size: 12pt;
-	list-style-image: url(cookie15.png);
-	list-style-position: inside;
-	text-align: center;
-	background-color: blanchedalmond;
-	
-	
- }
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #457392;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 0 15px;
+    color: #457392;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #2d4d63;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.container ul {
+    list-style: none;
+    text-align: center;
+}
+
+.container li {
+    padding: 8px;
+    font-size: 18px;
+}
+
+.surpresa {
+    text-align: center;
+    margin: 30px 0;
+}
+
+#botao {
+    background-color: #457392;
+    color: white;
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#botao:hover {
+    background-color: #2d4d63;
+}
+
+#mensagem {
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 15px;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.galeria {
+    text-align: center;
+    margin: 40px 0;
+}
+
 .galeria-container {
     display: flex;
     flex-wrap: wrap;
@@ -42,10 +106,22 @@ p{
 }
 
 .galeria-container img {
-    width: 300px;
-    height: 200px;
+    width: 280px;
+    height: 180px;
     object-fit: cover;
-    border: 2px solid #ccc;
-    border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.galeria-container img:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #ffffff;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+    margin-top: 40px;
 }
