@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale1.0">
     <title> Pedidos -Cookie da Cusca</title>
-    <link rel="stylesheet" href="estilocoockies.css">
+    <link rel="stylesheet" href="estilocookie.css">
     <link href=""https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -19,11 +19,13 @@
     <main class ="container">
         <section>
             <h2>Preencha o formulário abaixo</h2>
-            <form id="form-pedido">
+           <form id="form-pedido" class="form-section">
                 <label for= "nome"> Nome:</label>
                 <input type= "text" id="nome" name="nome" required>
+                <br>
                 <label for ="telefone">Telefone:</label>
                 <input ="tel" id="telefone" name ="telefone" placeholder="(51) 00000-0000" required>
+                <br>
                 <label for ="sabor">Escolha o sabor:</label>
                 <select id="sabor" name="sabor" required>
                     <option value="">Selecione...</option>
@@ -33,11 +35,18 @@
                     <option value="Nutella">Nutella</option>
                     <option value="Stikadinho">Stikadinho</option>
                 </select>
+                <br>
                 <label for="'quantidade">Quantos biscotitos:</label>
                 <input type="number" id "quantidade" name="quantidade" min="1" max="50" required>
                 <!-- no futuro melhorar para colocar a quantidade de cada -->
+                 <br>
                 <label for="observacoes">Observações:</label>
+                <br>
                 <textarea id="observacoes" name="observacoes" rows="5" placeholder="Alguma observação? voce pode especificar a quantidade de cada cookie aqui "></textarea>
+                <br>
+                <label for"entrega"> Data de Entrega: </label>
+                <input type="date" name="entrega" required>
+                <br>
                 <button type="submit">Enviar Pedido</button>
             
             </form>

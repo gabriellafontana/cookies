@@ -1,4 +1,4 @@
-/*mais bonito e menos caotico*/
+/*mais bonito e menos caotico*/ PAGINA PRINCIPAL
 * {
     margin: 0;
     padding: 0;
@@ -44,7 +44,7 @@ nav a:hover {
     max-width: 800px;
     margin: 40px auto;
     padding: 20px;
-    background: #fff;
+    background: #ffff;
     border-radius: 10px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.05);
 }
@@ -124,4 +124,16 @@ footer {
     background-color: #ffffff;
     box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
     margin-top: 40px;
+}
+
+/* PAGINA DE PEDIDOS*/
+
+.form-section {
+   background: #ffffff;
+   padding: 20px;
+   max-width: 500px;
+   margin: 30px auto; 
+   padding: 20px;
+   border-radius: 10px;
+   
 }
